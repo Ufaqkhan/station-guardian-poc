@@ -14,7 +14,8 @@ This README covers:
 5. [Repository layout and script reference](#5-repository-layout-and-script-reference)
 
 More detail: [docs/NEW_SERVER.md](docs/NEW_SERVER.md) (setup), [docs/PIPELINE.md](docs/PIPELINE.md) (commands and
-lessons), [docs/POC_REPORT.md](docs/POC_REPORT.md) (the report delivered with the videos).
+lessons), [docs/POC_REPORT.md](docs/POC_REPORT.md) (the report delivered with the videos),
+[docs/V6_PAN2.md](docs/V6_PAN2.md) (the v6 video: PAN 2 for 18–90 s, and how to run it on another machine).
 
 ---
 
@@ -31,6 +32,10 @@ Delivered on 2026-10-22. The files are not in git (see [section 3.2](#32-get-the
 | `StoryA_twin_GP02_{annotated,cctv,clean}.mp4`, `StoryA_twin_GP02_beat_sheet.jpg` | The same for the benign twin | 560 frames, 35.0 s |
 
 Each beat is 80 frames, which is 5.0 s at 16 fps.
+
+**Later version, v6 (2026-11-20).** The first 18 s are the same. The rest are four chained 18 s clips from PAN 2
+(`IFM/PAN2`), composited on the same plate with the same shadows and 1080p finish. Files:
+`StoryA_GP02_v6_{clean,cctv,annotated}.mp4`. Setup, data and commands are in [docs/V6_PAN2.md](docs/V6_PAN2.md).
 
 ---
 

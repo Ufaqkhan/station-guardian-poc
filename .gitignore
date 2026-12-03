@@ -30,6 +30,7 @@
 *.jpg
 *.jpeg
 *.webp
+*.avif
 # small figures for the docs may be added on purpose:
 !docs/media/*.jpg
 !docs/media/*.png

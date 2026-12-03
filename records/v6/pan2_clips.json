@@ -1,0 +1,566 @@
+{
+ "video": "StoryA_GP02_v6 (2026-11-20)",
+ "t0_frame_16fps": 288,
+ "merge": "TAG=hybrid2 T0=288 CLIPS='seat18b_s1 seat2b_s1 grabE_s2 afterG_s1' PREFIX=StoryA_GP02_v6 slurm/submit.sh hybrid --time=04:00:00",
+ "clips": [
+  {
+   "clip": "seat18b_s1",
+   "story_time": "18-36 s",
+   "start_frame": "v5 r3 1080p frame 288 (18.0 s), resized to 1248x704",
+   "start_png": "work/pan2/in/seat18b_start.png",
+   "seed": 1,
+   "steps": 50,
+   "frames": 433,
+   "fps": 24,
+   "size": "1248x704",
+   "render_seconds_h200": 2756,
+   "guardrail": "disabled (disable_safety_checker)",
+   "refined_prompt": {
+    "video_style": "Photorealistic fixed CCTV security camera footage of a real UK railway platform, natural colour, one uninterrupted continuous static shot.",
+    "lighting": "Bright afternoon sun from behind the camera on the left casts hard diagonal shadows of the black railings and benches across the grey asphalt; people are sunlit with crisp shadows at their feet.",
+    "perspective_view": "High fixed camera above the platform looking steeply down and along it: track and white platform edge on the left, buff tactile paving and a bright yellow safety line through the middle, a black metal railing with dark slatted benches with purple armrests on the right, a yellow grit bin at the bottom right. People appear full-length and small to medium in frame.",
+    "subjects_lifecycle": [
+     {
+      "subject_id": "<|Subject1|>",
+      "display_name": "Woman in pale-blue sweater",
+      "subject_attribute": "Young adult woman, slim, long straight light-brown hair, pale-blue fluffy knit sweater, loose black midi skirt, black opaque tights, black ankle boots, small black cross-body bag on a thin strap at her hip."
+     },
+     {
+      "subject_id": "<|Subject2|>",
+      "display_name": "Man in mustard-yellow sweater",
+      "subject_attribute": "White British man in his early thirties, fair skin, short neat light-brown hair, clean-shaven, chunky mustard-yellow knit crew-neck sweater with one wide navy band across the chest, dark-blue straight jeans, brown leather boots."
+     }
+    ],
+    "init_frame_visual_description": "On the nearer of the two benches on the right the woman sits alone on the far seat of the bench, just in front of its far purple armrest, facing the walkway, looking down at the phone in both hands, her small black bag on the empty seat beside her. The man stands on the walkway right in front of the bench next to her, bending slightly at the waist to look down at her phone. The rest of the platform is empty.",
+    "events": [
+     {
+      "event_index": 0,
+      "time_range_sec": "0 to 6",
+      "event_description": "Without looking up, she pulls her bag from the seat beside her onto her lap herself. He straightens up, turns and sits down on that seat, right next to her on the side nearer the camera, between the purple armrests: his hips on the seat, his back to the backrest, his feet flat on the ground, his hands on his own knees, his shoulder close to hers. He does not touch her, her bag or her phone. Her face stays tense and unsmiling.",
+      "camera_motion": [
+       {
+        "time_range_sec": "0 to 6",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "0 to 1.5",
+        "action": "<|Subject1|> pulls her own bag onto her lap without looking at <|Subject2|>"
+       },
+       {
+        "time_range_sec": "1 to 5",
+        "action": "<|Subject2|> sits down on the seat right next to <|Subject1|>, hands on his knees"
+       },
+       {
+        "time_range_sec": "5 to 6",
+        "action": "<|Subject2|> settles on the seat, feet on the ground"
+       }
+      ]
+     },
+     {
+      "event_index": 1,
+      "time_range_sec": "6 to 12",
+      "event_description": "Sitting upright, he turns his upper body towards her and talks at her with small hand gestures in front of his own chest. She keeps her eyes on her phone with a cold, uncomfortable, unsmiling expression and shakes her head once without looking at him.",
+      "camera_motion": [
+       {
+        "time_range_sec": "6 to 12",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "6 to 12",
+        "action": "<|Subject2|> turns towards <|Subject1|> and talks at her, gesturing"
+       },
+       {
+        "time_range_sec": "8 to 10",
+        "action": "<|Subject1|> shakes her head, unsmiling, eyes on her phone"
+       }
+      ]
+     },
+     {
+      "event_index": 2,
+      "time_range_sec": "12 to 18",
+      "event_description": "He leans his torso in towards her side, still talking, his head a forearm's length from hers. She leans away towards the far armrest and turns her shoulder to him, holding her phone close; their heads stay apart.",
+      "camera_motion": [
+       {
+        "time_range_sec": "12 to 18",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "12 to 18",
+        "action": "<|Subject2|> leans in towards <|Subject1|>, talking"
+       },
+       {
+        "time_range_sec": "12.5 to 18",
+        "action": "<|Subject1|> leans away to the far armrest and turns her shoulder to <|Subject2|>"
+       }
+      ]
+     }
+    ],
+    "quality": {
+     "video_quality": "Sharp, steady security-camera clarity with stable faces, hands and clothing.",
+     "text_logos_overlays": "Painted white 'Mind the Gap' lettering on the platform surface stays fixed.",
+     "artifacts": null
+    }
+   },
+   "negative_prompt": "{\"video_style\":\"low quality, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, watermark, subtitle, AIGC text, oily waxy plastic texture, oversaturation or color cast, color clipping or chroma bleeding, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, discontinuous shot, scene cut, hard cut, crossfade, fade-in, fade-out, fading transition, scene replacement, spontaneous object or person pop-in or disappearance, duplicated or missing people or props, identity or count drift, rigid-object deformation or morphing, bending or melting rigid structures, structural shape or component drift\",\"lighting\":\"overexposure, clipped highlights, underexposure, harsh lighting, overly deep skin shadows, brightness fading, excessive lighting saturation, chroma-clipped highlights, neon-like skin tones, colored spill overwhelming local material colors, oversaturated bloom, unnatural neon color casts, hue drift, chroma noise, bad white balance, color pulsing, flickering light, unnatural lighting\",\"perspective_view\":\"warped geometry, distorted perspective, inconsistent spatial relationships, unmotivated layout changes, camera teleport or jump, viewpoint reset, wrong depth or occlusion\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"malformed inconsistent subject\",\"subject_attribute\":\"broken anatomy, distorted body proportions, reversed pelvis, twisted torso, deformed arms or legs, reversed joints, fused feet or toes, warped or collapsing faces, transparent or floating head and body, missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, blurred or fused fingers, missing thumbs, extra or missing fingers, malformed wrists, extra limbs, duplicated hands, mirrored face, identity drift, wrong relative sizes, human-object fusion, unintended body-material fusion, loss of separate material boundaries, opaque white nail polish, gray nail polish, chalky opaque fingernails, artificial acrylic nails\"}],\"init_frame_visual_description\":\"blur or softness, reduced detail, noise or compression artifacts, clipped highlights, blurred sidebar, black border or letterboxing, oily waxy plastic surfaces, oversaturation or color cast, exaggerated local contrast, exposure fading, bad white balance, smeared dense textures, blurred or distorted face, transparent or missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, disconnected wrists or forearms, discontinuous limb-to-torso connections, twisted torso, fused or missing fingers, missing thumbs, malformed wrists, duplicated limbs, deformed arms or legs, reversed knees, fused toes, warped geometry, deformed or asymmetrically warped rigid objects, bent rigid structures, incorrect rigid part geometry, topology, proportions, or component count, wrong occlusion, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration, collision, impossible contact, wrong sizes.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 18\",\"event_description\":\"blur, softness, reduced detail, compression artifacts, clipped highlights, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, oily oversaturated or color-pulsing surfaces, shimmering surface detail, fingers fusing or changing count, hands smearing, facial features merging, reversed joints, upper body rotating independently of attached hips and feet, corkscrewed waist, limbs changing length or attachment after occlusion, transparent body or head, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, body parts moving independently, vanishing limb-to-torso connections, merged people or limbs, limbs fused into torso, merged or fused feet and toes, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration or clipping, objects colliding or morphing, rigid objects tearing, fragmenting, fusing, bending, melting or changing dimensions, topology, silhouette, component count or layout, subjects changing identity, splitting or duplicating, objects appearing or disappearing without entry, exit or occlusion, changed identity or count after occlusion, state changes inconsistent with the causing action, broken physics, uncaused deformation or motion, state changes preceding the causing interaction, loss of coupling during contact, pose jumps, discontinuous shot, camera jump, hard scene cut, crossfade, fade-in, fade-out, fading transition, scene replacement or viewpoint reset.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 18\",\"camera_motion\":[\"camera_jump\",\"hard_cut\",\"viewpoint_reset\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 18\",\"action\":\"<|Subject1|> fingers fusing during grip changes, palms merging with props, wrists collapsing, crossed limbs fusing, intersecting or swapping attachment, duplicated hands or feet, detached or disembodied hands or limbs, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, merged or fused feet and toes, unstable contact, unintended grip slip, hand-object penetration, body-object penetration, passage through solid surfaces instead of openings, object-object penetration, merged or fused objects, rigid objects fragmenting, fusing, smearing or changing dimensions during motion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, floating or hovering objects, unsupported objects, objects duplicating, splitting or disappearing during interaction or occlusion, unchanged action result, pose jump\"}]}],\"quality\":{\"video_quality\":\"low resolution, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, oily waxy plastic surfaces, greasy highlights, oversaturated colors, faded or washed-out colors, exposure fading, smeared faces, hands or held objects, surface detail smearing or swimming, material or existing markings changing without a physical cause, color or shape morphing, object pop-in or pop-out, sudden disappearance, missing persistent objects, object duplication or count drift, rigid-object warping or deformation, changing rigid proportions, topology, silhouette, or component layout\",\"text_logos_overlays\":\"watermark, subtitle, captions, AIGC text or logo\",\"artifacts\":[\"watermark\",\"template_or_text_dominated\",\"talking_head\",\"visual_quality_issue\",\"edited_or_discontinuous\",\"video_game\",\"animation\",\"ai_generated_content\",\"black_border\",\"ken_burn\",\"time_lapse\",\"blurred_sidebar\",\"hard_scene_cuts\"]}}"
+  },
+  {
+   "clip": "seat2b_s1",
+   "story_time": "36-54 s",
+   "start_frame": "last frame of seat18b_s1",
+   "start_png": "work/pan2/in/seat2b_start.png",
+   "seed": 1,
+   "steps": 50,
+   "frames": 433,
+   "fps": 24,
+   "size": "1248x704",
+   "render_seconds_h200": 2759,
+   "guardrail": "disabled (disable_safety_checker)",
+   "refined_prompt": {
+    "video_style": "Photorealistic fixed CCTV security camera footage of a real UK railway platform, natural colour, one uninterrupted continuous static shot.",
+    "lighting": "Bright afternoon sun from behind the camera on the left casts hard diagonal shadows of the black railings and benches across the grey asphalt; people are sunlit with crisp shadows at their feet.",
+    "perspective_view": "High fixed camera above the platform looking steeply down and along it: track and white platform edge on the left, buff tactile paving and a bright yellow safety line through the middle, a black metal railing with dark slatted benches with purple armrests on the right, a yellow grit bin at the bottom right. People appear full-length and small to medium in frame.",
+    "subjects_lifecycle": [
+     {
+      "subject_id": "<|Subject1|>",
+      "display_name": "Woman in mid-blue sweater",
+      "subject_attribute": "Young adult woman, slim, long straight light-brown hair, mid-blue fluffy knit sweater, loose black midi skirt, black opaque tights, black ankle boots, small black cross-body bag on a thin strap at her hip."
+     },
+     {
+      "subject_id": "<|Subject2|>",
+      "display_name": "Man in mustard-yellow sweater",
+      "subject_attribute": "White British man in his early thirties, fair skin, short neat light-brown hair, clean-shaven, chunky mustard-yellow knit crew-neck sweater with one wide navy band across the chest, dark-blue straight jeans, brown leather boots."
+     }
+    ],
+    "init_frame_visual_description": "On the nearer bench on the right the woman sits on the far seat holding her phone in both hands, her mid-blue sweater sleeves pulled down, her small black bag on her lap, glancing sideways at the man with a wary frown. The man sits on the seat right next to her on the side nearer the camera, turned slightly towards her, forearms on his knees and hands clasped. The rest of the platform is empty.",
+    "events": [
+     {
+      "event_index": 0,
+      "time_range_sec": "0 to 5",
+      "event_description": "He turns his whole upper body towards her and stretches his near arm across to her, his open hand stopping just short of her forearm, then pulls the hand back to his own knee. She jerks her arm in against her body, clutches her bag to her stomach and glares at him, frowning.",
+      "camera_motion": [
+       {
+        "time_range_sec": "0 to 5",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "0.5 to 2.5",
+        "action": "<|Subject2|> stretches his arm across towards the forearm of <|Subject1|> and pulls it back"
+       },
+       {
+        "time_range_sec": "1 to 5",
+        "action": "<|Subject1|> jerks her arm in, clutches her bag and glares at <|Subject2|>"
+       }
+      ]
+     },
+     {
+      "event_index": 1,
+      "time_range_sec": "5 to 10",
+      "event_description": "Facing her, he talks at her insistently, leaning his torso towards her and gesturing with both hands in front of his own chest, nodding and shrugging. She sits rigid and frowning, eyes on her phone, her shoulder turned to him.",
+      "camera_motion": [
+       {
+        "time_range_sec": "5 to 10",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "5 to 10",
+        "action": "<|Subject2|> leans towards <|Subject1|>, talking insistently, gesturing and shrugging"
+       },
+       {
+        "time_range_sec": "5 to 10",
+        "action": "<|Subject1|> sits rigid and frowning, shoulder turned to <|Subject2|>"
+       }
+      ]
+     },
+     {
+      "event_index": 2,
+      "time_range_sec": "10 to 14",
+      "event_description": "He slides along the seat until his shoulder is right beside hers. She leans away against the far armrest, frowning, and turns her face away from him; their heads stay a forearm's length apart.",
+      "camera_motion": [
+       {
+        "time_range_sec": "10 to 14",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "10 to 12",
+        "action": "<|Subject2|> slides closer along the seat to <|Subject1|>"
+       },
+       {
+        "time_range_sec": "11 to 14",
+        "action": "<|Subject1|> leans away to the far armrest and turns her face away"
+       }
+      ]
+     },
+     {
+      "event_index": 3,
+      "time_range_sec": "14 to 18",
+      "event_description": "She stands up with her bag on its strap at her hip and takes two steps out onto the walkway, then turns to face him, tense. He stands up too and stays beside the end of the bench, holding his phone in both hands in front of his chest, looking at her. For the last two seconds both stand still, two arm's lengths apart, facing each other.",
+      "camera_motion": [
+       {
+        "time_range_sec": "14 to 18",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "14 to 15.5",
+        "action": "<|Subject1|> stands up and steps out onto the walkway"
+       },
+       {
+        "time_range_sec": "15 to 16",
+        "action": "<|Subject2|> stands up beside the end of the bench, holding his phone"
+       },
+       {
+        "time_range_sec": "16 to 18",
+        "action": "<|Subject1|> and <|Subject2|> stand still, two arm's lengths apart, facing each other"
+       }
+      ]
+     }
+    ],
+    "quality": {
+     "video_quality": "Sharp, steady security-camera clarity with stable faces, hands and clothing.",
+     "text_logos_overlays": "Painted white 'Mind the Gap' lettering on the platform surface stays fixed.",
+     "artifacts": null
+    }
+   },
+   "negative_prompt": "{\"video_style\":\"low quality, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, watermark, subtitle, AIGC text, oily waxy plastic texture, oversaturation or color cast, color clipping or chroma bleeding, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, discontinuous shot, scene cut, hard cut, crossfade, fade-in, fade-out, fading transition, scene replacement, spontaneous object or person pop-in or disappearance, duplicated or missing people or props, identity or count drift, rigid-object deformation or morphing, bending or melting rigid structures, structural shape or component drift\",\"lighting\":\"overexposure, clipped highlights, underexposure, harsh lighting, overly deep skin shadows, brightness fading, excessive lighting saturation, chroma-clipped highlights, neon-like skin tones, colored spill overwhelming local material colors, oversaturated bloom, unnatural neon color casts, hue drift, chroma noise, bad white balance, color pulsing, flickering light, unnatural lighting\",\"perspective_view\":\"warped geometry, distorted perspective, inconsistent spatial relationships, unmotivated layout changes, camera teleport or jump, viewpoint reset, wrong depth or occlusion\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"malformed inconsistent subject\",\"subject_attribute\":\"broken anatomy, distorted body proportions, reversed pelvis, twisted torso, deformed arms or legs, reversed joints, fused feet or toes, warped or collapsing faces, transparent or floating head and body, missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, blurred or fused fingers, missing thumbs, extra or missing fingers, malformed wrists, extra limbs, duplicated hands, mirrored face, identity drift, wrong relative sizes, human-object fusion, unintended body-material fusion, loss of separate material boundaries, opaque white nail polish, gray nail polish, chalky opaque fingernails, artificial acrylic nails\"}],\"init_frame_visual_description\":\"blur or softness, reduced detail, noise or compression artifacts, clipped highlights, blurred sidebar, black border or letterboxing, oily waxy plastic surfaces, oversaturation or color cast, exaggerated local contrast, exposure fading, bad white balance, smeared dense textures, blurred or distorted face, transparent or missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, disconnected wrists or forearms, discontinuous limb-to-torso connections, twisted torso, fused or missing fingers, missing thumbs, malformed wrists, duplicated limbs, deformed arms or legs, reversed knees, fused toes, warped geometry, deformed or asymmetrically warped rigid objects, bent rigid structures, incorrect rigid part geometry, topology, proportions, or component count, wrong occlusion, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration, collision, impossible contact, wrong sizes.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 18\",\"event_description\":\"blur, softness, reduced detail, compression artifacts, clipped highlights, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, oily oversaturated or color-pulsing surfaces, shimmering surface detail, fingers fusing or changing count, hands smearing, facial features merging, reversed joints, upper body rotating independently of attached hips and feet, corkscrewed waist, limbs changing length or attachment after occlusion, transparent body or head, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, body parts moving independently, vanishing limb-to-torso connections, merged people or limbs, limbs fused into torso, merged or fused feet and toes, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration or clipping, objects colliding or morphing, rigid objects tearing, fragmenting, fusing, bending, melting or changing dimensions, topology, silhouette, component count or layout, subjects changing identity, splitting or duplicating, objects appearing or disappearing without entry, exit or occlusion, changed identity or count after occlusion, state changes inconsistent with the causing action, broken physics, uncaused deformation or motion, state changes preceding the causing interaction, loss of coupling during contact, pose jumps, discontinuous shot, camera jump, hard scene cut, crossfade, fade-in, fade-out, fading transition, scene replacement or viewpoint reset.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 18\",\"camera_motion\":[\"camera_jump\",\"hard_cut\",\"viewpoint_reset\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 18\",\"action\":\"<|Subject1|> fingers fusing during grip changes, palms merging with props, wrists collapsing, crossed limbs fusing, intersecting or swapping attachment, duplicated hands or feet, detached or disembodied hands or limbs, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, merged or fused feet and toes, unstable contact, unintended grip slip, hand-object penetration, body-object penetration, passage through solid surfaces instead of openings, object-object penetration, merged or fused objects, rigid objects fragmenting, fusing, smearing or changing dimensions during motion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, floating or hovering objects, unsupported objects, objects duplicating, splitting or disappearing during interaction or occlusion, unchanged action result, pose jump\"}]}],\"quality\":{\"video_quality\":\"low resolution, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, oily waxy plastic surfaces, greasy highlights, oversaturated colors, faded or washed-out colors, exposure fading, smeared faces, hands or held objects, surface detail smearing or swimming, material or existing markings changing without a physical cause, color or shape morphing, object pop-in or pop-out, sudden disappearance, missing persistent objects, object duplication or count drift, rigid-object warping or deformation, changing rigid proportions, topology, silhouette, or component layout\",\"text_logos_overlays\":\"watermark, subtitle, captions, AIGC text or logo\",\"artifacts\":[\"watermark\",\"template_or_text_dominated\",\"talking_head\",\"visual_quality_issue\",\"edited_or_discontinuous\",\"video_game\",\"animation\",\"ai_generated_content\",\"black_border\",\"ken_burn\",\"time_lapse\",\"blurred_sidebar\",\"hard_scene_cuts\"]}}"
+  },
+  {
+   "clip": "grabE_s2",
+   "story_time": "54-72 s",
+   "start_frame": "last frame of seat2b_s1",
+   "start_png": "work/pan2/in/grabE_start.png",
+   "seed": 2,
+   "steps": 50,
+   "frames": 433,
+   "fps": 24,
+   "size": "1248x704",
+   "render_seconds_h200": 2794,
+   "guardrail": "disabled (disable_safety_checker)",
+   "refined_prompt": {
+    "video_style": "Photorealistic fixed CCTV security camera footage of a real UK railway platform, natural colour, one uninterrupted continuous static shot.",
+    "lighting": "Bright afternoon sun from behind the camera on the left casts hard diagonal shadows of the black railings and benches across the grey asphalt; people are sunlit with crisp shadows at their feet.",
+    "perspective_view": "High fixed camera above the platform looking steeply down and along it: track and white platform edge on the left, buff tactile paving and a bright yellow safety line through the middle, a black metal railing with dark slatted benches with purple armrests on the right, a yellow grit bin at the bottom right. People appear full-length and small to medium in frame.",
+    "subjects_lifecycle": [
+     {
+      "subject_id": "<|Subject1|>",
+      "display_name": "Woman in mid-blue sweater",
+      "subject_attribute": "Young adult woman, slim, long straight light-brown hair, mid-blue fluffy knit sweater, loose black midi skirt, black opaque tights, black ankle boots, small black cross-body bag on a thin strap at her hip."
+     },
+     {
+      "subject_id": "<|Subject2|>",
+      "display_name": "Man in mustard-yellow sweater",
+      "subject_attribute": "White British man in his early thirties, fair skin, short neat light-brown hair, clean-shaven, chunky mustard-yellow knit crew-neck sweater with one wide navy band across the chest, dark-blue straight jeans, brown leather boots."
+     }
+    ],
+    "init_frame_visual_description": "The woman and the man stand facing each other about an arm's length apart on the walkway just left of the nearer bench, in the middle of the frame. She stands on the left, upright and tense, in her mid-blue sweater, her small black bag on its strap at her left hip. He stands on the right beside the end of the bench, holding his phone in both hands in front of his chest, looking at her.",
+    "events": [
+     {
+      "event_index": 0,
+      "time_range_sec": "0 to 1.5",
+      "event_description": "She turns away from him and walks off down the platform towards the bottom left of the frame. He pockets his phone and strides after her.",
+      "camera_motion": [
+       {
+        "time_range_sec": "0 to 1.5",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "0 to 1.5",
+        "action": "<|Subject1|> turns away and walks off towards the camera"
+       },
+       {
+        "time_range_sec": "0.3 to 1.5",
+        "action": "<|Subject2|> pockets his phone and strides after <|Subject1|>"
+       }
+      ]
+     },
+     {
+      "event_index": 1,
+      "time_range_sec": "1.5 to 6",
+      "event_description": "He catches up on her right side and grabs her upper right arm with his left hand at arm's length, pulling her back as she tries to walk on. She leans her whole body hard away from him, angled away, twists round to face him and pushes at his wrist with her free hand, alarmed and tense. A clear gap stays between their bodies.",
+      "camera_motion": [
+       {
+        "time_range_sec": "1.5 to 6",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "1.5 to 2.3",
+        "action": "<|Subject2|> grabs the upper arm of <|Subject1|> at arm's length and pulls her back"
+       },
+       {
+        "time_range_sec": "2.0 to 6",
+        "action": "<|Subject1|> leans hard away, twists round to <|Subject2|> and pushes at his wrist"
+       }
+      ]
+     },
+     {
+      "event_index": 2,
+      "time_range_sec": "6 to 11",
+      "event_description": "He yanks her back towards him by the arm. She plants her feet and pulls against his grip, reaching across with her left hand to prise his fingers off her arm, twisting her shoulder away.",
+      "camera_motion": [
+       {
+        "time_range_sec": "6 to 11",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "6 to 11",
+        "action": "<|Subject2|> yanks <|Subject1|> back by the arm and keeps hold"
+       },
+       {
+        "time_range_sec": "6.5 to 11",
+        "action": "<|Subject1|> pulls against the grip and prises at the hand of <|Subject2|>"
+       }
+      ]
+     },
+     {
+      "event_index": 3,
+      "time_range_sec": "11 to 14",
+      "event_description": "Still gripping her arm he pulls her round to face him and shouts at her from arm's length, jabbing a finger at her; their faces stay well apart. She leans back, turns her head away and pushes against his chest with her free hand, arm straight.",
+      "camera_motion": [
+       {
+        "time_range_sec": "11 to 14",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "11 to 14",
+        "action": "<|Subject2|> shouts at <|Subject1|> from arm's length, jabbing a finger at her"
+       },
+       {
+        "time_range_sec": "11.5 to 14",
+        "action": "<|Subject1|> leans back and pushes against the chest of <|Subject2|>"
+       }
+      ]
+     },
+     {
+      "event_index": 4,
+      "time_range_sec": "14 to 16",
+      "event_description": "She wrenches her arm free and steps back to arm's length, then pushes him away with both flat palms on his chest, both arms straight out, her head held back. He stumbles two steps backwards to the bench, arms out for balance.",
+      "camera_motion": [
+       {
+        "time_range_sec": "14 to 16",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "14 to 14.6",
+        "action": "<|Subject1|> wrenches her arm free and steps back to arm's length"
+       },
+       {
+        "time_range_sec": "14.6 to 15.2",
+        "action": "<|Subject1|> pushes <|Subject2|> away with both palms on his chest, arms straight"
+       },
+       {
+        "time_range_sec": "15 to 16",
+        "action": "<|Subject2|> stumbles backwards to the bench"
+       }
+      ]
+     },
+     {
+      "event_index": 5,
+      "time_range_sec": "16 to 18",
+      "event_description": "He stands by the bench catching his breath, arms hanging at his sides. She stands three steps away from him holding her bag strap, watching him. For these two seconds both stand still.",
+      "camera_motion": [
+       {
+        "time_range_sec": "16 to 18",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "16 to 18",
+        "action": "<|Subject2|> stands still by the bench, arms at his sides"
+       },
+       {
+        "time_range_sec": "16 to 18",
+        "action": "<|Subject1|> stands still three steps away, holding her bag strap"
+       }
+      ]
+     }
+    ],
+    "quality": {
+     "video_quality": "Sharp, steady security-camera clarity with stable faces, hands and clothing.",
+     "text_logos_overlays": "Painted white 'Mind the Gap' lettering on the platform surface stays fixed.",
+     "artifacts": null
+    }
+   },
+   "negative_prompt": "{\"video_style\":\"low quality, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, watermark, subtitle, AIGC text, oily waxy plastic texture, oversaturation or color cast, color clipping or chroma bleeding, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, discontinuous shot, scene cut, hard cut, crossfade, fade-in, fade-out, fading transition, scene replacement, spontaneous object or person pop-in or disappearance, duplicated or missing people or props, identity or count drift, rigid-object deformation or morphing, bending or melting rigid structures, structural shape or component drift\",\"lighting\":\"overexposure, clipped highlights, underexposure, harsh lighting, overly deep skin shadows, brightness fading, excessive lighting saturation, chroma-clipped highlights, neon-like skin tones, colored spill overwhelming local material colors, oversaturated bloom, unnatural neon color casts, hue drift, chroma noise, bad white balance, color pulsing, flickering light, unnatural lighting\",\"perspective_view\":\"warped geometry, distorted perspective, inconsistent spatial relationships, unmotivated layout changes, camera teleport or jump, viewpoint reset, wrong depth or occlusion\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"malformed inconsistent subject\",\"subject_attribute\":\"broken anatomy, distorted body proportions, reversed pelvis, twisted torso, deformed arms or legs, reversed joints, fused feet or toes, warped or collapsing faces, transparent or floating head and body, missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, blurred or fused fingers, missing thumbs, extra or missing fingers, malformed wrists, extra limbs, duplicated hands, mirrored face, identity drift, wrong relative sizes, human-object fusion, unintended body-material fusion, loss of separate material boundaries, opaque white nail polish, gray nail polish, chalky opaque fingernails, artificial acrylic nails\"}],\"init_frame_visual_description\":\"blur or softness, reduced detail, noise or compression artifacts, clipped highlights, blurred sidebar, black border or letterboxing, oily waxy plastic surfaces, oversaturation or color cast, exaggerated local contrast, exposure fading, bad white balance, smeared dense textures, blurred or distorted face, transparent or missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, disconnected wrists or forearms, discontinuous limb-to-torso connections, twisted torso, fused or missing fingers, missing thumbs, malformed wrists, duplicated limbs, deformed arms or legs, reversed knees, fused toes, warped geometry, deformed or asymmetrically warped rigid objects, bent rigid structures, incorrect rigid part geometry, topology, proportions, or component count, wrong occlusion, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration, collision, impossible contact, wrong sizes.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 18\",\"event_description\":\"blur, softness, reduced detail, compression artifacts, clipped highlights, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, oily oversaturated or color-pulsing surfaces, shimmering surface detail, fingers fusing or changing count, hands smearing, facial features merging, reversed joints, upper body rotating independently of attached hips and feet, corkscrewed waist, limbs changing length or attachment after occlusion, transparent body or head, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, body parts moving independently, vanishing limb-to-torso connections, merged people or limbs, limbs fused into torso, merged or fused feet and toes, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration or clipping, objects colliding or morphing, rigid objects tearing, fragmenting, fusing, bending, melting or changing dimensions, topology, silhouette, component count or layout, subjects changing identity, splitting or duplicating, objects appearing or disappearing without entry, exit or occlusion, changed identity or count after occlusion, state changes inconsistent with the causing action, broken physics, uncaused deformation or motion, state changes preceding the causing interaction, loss of coupling during contact, pose jumps, discontinuous shot, camera jump, hard scene cut, crossfade, fade-in, fade-out, fading transition, scene replacement or viewpoint reset.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 18\",\"camera_motion\":[\"camera_jump\",\"hard_cut\",\"viewpoint_reset\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 18\",\"action\":\"<|Subject1|> fingers fusing during grip changes, palms merging with props, wrists collapsing, crossed limbs fusing, intersecting or swapping attachment, duplicated hands or feet, detached or disembodied hands or limbs, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, merged or fused feet and toes, unstable contact, unintended grip slip, hand-object penetration, body-object penetration, passage through solid surfaces instead of openings, object-object penetration, merged or fused objects, rigid objects fragmenting, fusing, smearing or changing dimensions during motion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, floating or hovering objects, unsupported objects, objects duplicating, splitting or disappearing during interaction or occlusion, unchanged action result, pose jump\"}]}],\"quality\":{\"video_quality\":\"low resolution, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, oily waxy plastic surfaces, greasy highlights, oversaturated colors, faded or washed-out colors, exposure fading, smeared faces, hands or held objects, surface detail smearing or swimming, material or existing markings changing without a physical cause, color or shape morphing, object pop-in or pop-out, sudden disappearance, missing persistent objects, object duplication or count drift, rigid-object warping or deformation, changing rigid proportions, topology, silhouette, or component layout\",\"text_logos_overlays\":\"watermark, subtitle, captions, AIGC text or logo\",\"artifacts\":[\"watermark\",\"template_or_text_dominated\",\"talking_head\",\"visual_quality_issue\",\"edited_or_discontinuous\",\"video_game\",\"animation\",\"ai_generated_content\",\"black_border\",\"ken_burn\",\"time_lapse\",\"blurred_sidebar\",\"hard_scene_cuts\"]}}"
+  },
+  {
+   "clip": "afterG_s1",
+   "story_time": "72-90 s",
+   "start_frame": "last frame of grabE_s2",
+   "start_png": "work/pan2/in/afterG_start.png",
+   "seed": 1,
+   "steps": 50,
+   "frames": 433,
+   "fps": 24,
+   "size": "1248x704",
+   "render_seconds_h200": 2731,
+   "guardrail": "disabled (disable_safety_checker)",
+   "refined_prompt": {
+    "video_style": "Photorealistic fixed CCTV security camera footage of a real UK railway platform, natural colour, one uninterrupted continuous static shot.",
+    "lighting": "Bright afternoon sun from behind the camera on the left casts hard diagonal shadows of the black railings and benches across the grey asphalt; people are sunlit with crisp shadows at their feet.",
+    "perspective_view": "High fixed camera above the platform looking steeply down and along it: track and white platform edge on the left, buff tactile paving and a bright yellow safety line through the middle, a black metal railing with dark slatted benches with purple armrests on the right, a yellow grit bin at the bottom right. People appear full-length and small to medium in frame.",
+    "subjects_lifecycle": [
+     {
+      "subject_id": "<|Subject1|>",
+      "display_name": "Woman in mid-blue sweater",
+      "subject_attribute": "Young adult woman, slim, long straight light-brown hair, mid-blue fluffy knit sweater, loose black midi skirt, black opaque tights, black ankle boots, small black cross-body bag on a thin strap at her hip."
+     },
+     {
+      "subject_id": "<|Subject2|>",
+      "display_name": "Man in mustard-yellow sweater",
+      "subject_attribute": "White British man in his early thirties, fair skin, short neat light-brown hair, clean-shaven, chunky mustard-yellow knit crew-neck sweater with one wide navy band across the chest, dark-blue straight jeans, brown leather boots."
+     }
+    ],
+    "init_frame_visual_description": "The woman stands at the lower left of the frame on the yellow line, her back half to the camera, tense, arms at her sides, her small black bag on its strap at her hip, facing the man. The man stands in the middle of the frame, about two paces from her, his empty hands hanging at his sides, looking at her. The nearer bench is behind him on the right. Both are still.",
+    "events": [
+     {
+      "event_index": 0,
+      "time_range_sec": "0 to 4",
+      "event_description": "He backs away from her, step by step, to the nearer bench at the right, his empty hands open at his sides, watching her. She stays on her spot at the lower left beside the yellow line, frowning and upset, turning her head to watch him, holding the strap of her bag.",
+      "camera_motion": [
+       {
+        "time_range_sec": "0 to 4",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "0 to 4",
+        "action": "<|Subject2|> backs away from <|Subject1|> to the nearer bench, empty hands open"
+       },
+       {
+        "time_range_sec": "0 to 4",
+        "action": "<|Subject1|> stays on her spot at the lower left, frowning, watching <|Subject2|>"
+       }
+      ]
+     },
+     {
+      "event_index": 1,
+      "time_range_sec": "4 to 8",
+      "event_description": "He stands beside the nearer bench, about five paces from her, and spreads his arms, empty palms open. She turns half towards him, her face serious and anxious, and holds one palm out towards him to tell him to stay back, staying on the same spot.",
+      "camera_motion": [
+       {
+        "time_range_sec": "4 to 8",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "4 to 8",
+        "action": "<|Subject2|> stands beside the nearer bench and spreads his arms, empty palms open"
+       },
+       {
+        "time_range_sec": "4.5 to 8",
+        "action": "<|Subject1|> turns half towards <|Subject2|> and holds her palm out, on the same spot"
+       }
+      ]
+     },
+     {
+      "event_index": 2,
+      "time_range_sec": "8 to 13",
+      "event_description": "Keeping her palm out towards him, with her other hand she takes her phone from her bag and lifts it to her ear, speaking urgently, on the same spot at the lower left. He stays beside the bench, spreading his arms wide, empty palms open, remonstrating.",
+      "camera_motion": [
+       {
+        "time_range_sec": "8 to 13",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "8 to 13",
+        "action": "<|Subject1|> lifts her phone to her ear and speaks urgently, palm out, on the same spot"
+       },
+       {
+        "time_range_sec": "8 to 13",
+        "action": "<|Subject2|> stays beside the bench, arms spread wide, empty palms open"
+       }
+      ]
+     },
+     {
+      "event_index": 3,
+      "time_range_sec": "13 to 18",
+      "event_description": "She stands still on the same spot, anxious, phone at her ear and palm out towards him. He stays beside the bench and points at her with the bare index finger of his empty right hand, arm outstretched, his left hand empty at his side. The two stay about five paces apart until the end.",
+      "camera_motion": [
+       {
+        "time_range_sec": "13 to 18",
+        "camera_motion": [
+         "static"
+        ]
+       }
+      ],
+      "contained_actions": [
+       {
+        "time_range_sec": "13 to 18",
+        "action": "<|Subject1|> stands still on the same spot, phone at her ear, palm out"
+       },
+       {
+        "time_range_sec": "13.5 to 18",
+        "action": "<|Subject2|> points at <|Subject1|> with an empty hand from beside the bench"
+       }
+      ]
+     }
+    ],
+    "quality": {
+     "video_quality": "Sharp, steady security-camera clarity with stable faces, hands and clothing.",
+     "text_logos_overlays": "Painted white 'Mind the Gap' lettering on the platform surface stays fixed.",
+     "artifacts": null
+    }
+   },
+   "negative_prompt": "{\"video_style\":\"low quality, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, watermark, subtitle, AIGC text, oily waxy plastic texture, oversaturation or color cast, color clipping or chroma bleeding, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, discontinuous shot, scene cut, hard cut, crossfade, fade-in, fade-out, fading transition, scene replacement, spontaneous object or person pop-in or disappearance, duplicated or missing people or props, identity or count drift, rigid-object deformation or morphing, bending or melting rigid structures, structural shape or component drift\",\"lighting\":\"overexposure, clipped highlights, underexposure, harsh lighting, overly deep skin shadows, brightness fading, excessive lighting saturation, chroma-clipped highlights, neon-like skin tones, colored spill overwhelming local material colors, oversaturated bloom, unnatural neon color casts, hue drift, chroma noise, bad white balance, color pulsing, flickering light, unnatural lighting\",\"perspective_view\":\"warped geometry, distorted perspective, inconsistent spatial relationships, unmotivated layout changes, camera teleport or jump, viewpoint reset, wrong depth or occlusion\",\"subjects_lifecycle\":[{\"subject_id\":\"<|Subject1|>\",\"display_name\":\"malformed inconsistent subject\",\"subject_attribute\":\"broken anatomy, distorted body proportions, reversed pelvis, twisted torso, deformed arms or legs, reversed joints, fused feet or toes, warped or collapsing faces, transparent or floating head and body, missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, blurred or fused fingers, missing thumbs, extra or missing fingers, malformed wrists, extra limbs, duplicated hands, mirrored face, identity drift, wrong relative sizes, human-object fusion, unintended body-material fusion, loss of separate material boundaries, opaque white nail polish, gray nail polish, chalky opaque fingernails, artificial acrylic nails\"}],\"init_frame_visual_description\":\"blur or softness, reduced detail, noise or compression artifacts, clipped highlights, blurred sidebar, black border or letterboxing, oily waxy plastic surfaces, oversaturation or color cast, exaggerated local contrast, exposure fading, bad white balance, smeared dense textures, blurred or distorted face, transparent or missing body parts, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, disconnected wrists or forearms, discontinuous limb-to-torso connections, twisted torso, fused or missing fingers, missing thumbs, malformed wrists, duplicated limbs, deformed arms or legs, reversed knees, fused toes, warped geometry, deformed or asymmetrically warped rigid objects, bent rigid structures, incorrect rigid part geometry, topology, proportions, or component count, wrong occlusion, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration, collision, impossible contact, wrong sizes.\",\"events\":[{\"event_index\":0,\"time_range_sec\":\"0 to 18\",\"event_description\":\"blur, softness, reduced detail, compression artifacts, clipped highlights, flicker, jitter, ghosting, motion smear, choppy or laggy motion, slow motion, Ken Burns effect, unmotivated slow zoom over a frozen scene, pan across a still image, global frame scaling or drifting, simulated movement from a static photograph, repeated micro-motion loop, oily oversaturated or color-pulsing surfaces, shimmering surface detail, fingers fusing or changing count, hands smearing, facial features merging, reversed joints, upper body rotating independently of attached hips and feet, corkscrewed waist, limbs changing length or attachment after occlusion, transparent body or head, detached or disembodied body parts, floating hands or limbs, detached articulated parts, disconnected joints or supports, hands disconnected from wrists or forearms, body parts moving independently, vanishing limb-to-torso connections, merged people or limbs, limbs fused into torso, merged or fused feet and toes, floating or hovering objects, unsupported objects, object or human-object fusion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, merged objects, hand-object penetration, object-object penetration, penetration or clipping, objects colliding or morphing, rigid objects tearing, fragmenting, fusing, bending, melting or changing dimensions, topology, silhouette, component count or layout, subjects changing identity, splitting or duplicating, objects appearing or disappearing without entry, exit or occlusion, changed identity or count after occlusion, state changes inconsistent with the causing action, broken physics, uncaused deformation or motion, state changes preceding the causing interaction, loss of coupling during contact, pose jumps, discontinuous shot, camera jump, hard scene cut, crossfade, fade-in, fade-out, fading transition, scene replacement or viewpoint reset.\",\"camera_motion\":[{\"time_range_sec\":\"0 to 18\",\"camera_motion\":[\"camera_jump\",\"hard_cut\",\"viewpoint_reset\"]}],\"contained_actions\":[{\"time_range_sec\":\"0 to 18\",\"action\":\"<|Subject1|> fingers fusing during grip changes, palms merging with props, wrists collapsing, crossed limbs fusing, intersecting or swapping attachment, duplicated hands or feet, detached or disembodied hands or limbs, hands disconnected from wrists or forearms, discontinuous limb-to-torso connections, merged or fused feet and toes, unstable contact, unintended grip slip, hand-object penetration, body-object penetration, passage through solid surfaces instead of openings, object-object penetration, merged or fused objects, rigid objects fragmenting, fusing, smearing or changing dimensions during motion, unintended fusion of distinct surfaces or layers, loss of separate material boundaries, floating or hovering objects, unsupported objects, objects duplicating, splitting or disappearing during interaction or occlusion, unchanged action result, pose jump\"}]}],\"quality\":{\"video_quality\":\"low resolution, blur, softness, reduced detail, noise, compression, clipped highlights, blurred sidebar, black border, letterboxing, oily waxy plastic surfaces, greasy highlights, oversaturated colors, faded or washed-out colors, exposure fading, smeared faces, hands or held objects, surface detail smearing or swimming, material or existing markings changing without a physical cause, color or shape morphing, object pop-in or pop-out, sudden disappearance, missing persistent objects, object duplication or count drift, rigid-object warping or deformation, changing rigid proportions, topology, silhouette, or component layout\",\"text_logos_overlays\":\"watermark, subtitle, captions, AIGC text or logo\",\"artifacts\":[\"watermark\",\"template_or_text_dominated\",\"talking_head\",\"visual_quality_issue\",\"edited_or_discontinuous\",\"video_game\",\"animation\",\"ai_generated_content\",\"black_border\",\"ken_burn\",\"time_lapse\",\"blurred_sidebar\",\"hard_scene_cuts\"]}}"
+  }
+ ]
+}

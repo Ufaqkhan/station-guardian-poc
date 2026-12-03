@@ -26,7 +26,9 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--conf", type=float, default=0.3)
     ap.add_argument("--labels", default=None, help="also save a per-frame garment label map (npz, uint8, 0=none)")
+    ap.add_argument("--prompts", nargs="+", default=None, help="garment prompts (default: the PoC v2 garments)")
     args = ap.parse_args()
+    garments = args.prompts or GARMENTS
     from sam3.model.sam3_image_processor import Sam3Processor
     from sam3.model_builder import build_sam3_image_model
 
@@ -42,7 +44,7 @@ def main():
         lab = cv2.cvtColor(img, cv2.COLOR_RGB2LAB)
         st = proc.set_image(Image.fromarray(img))
         res[str(i)] = {}
-        for gi, g in enumerate(GARMENTS):
+        for gi, g in enumerate(garments):
             best = None
             for pr in ALT.get(g, [g]):
                 proc.reset_all_prompts(st)
@@ -72,7 +74,7 @@ def main():
             res[str(i)][g] = dict(n=int(mm.sum()), med=np.median(px, 0).tolist(), score=float(sc.max()))
     json.dump(res, open(args.out, "w"), indent=1)
     if labels is not None:
-        np.savez_compressed(args.labels, labels=labels, garments=np.array(GARMENTS))
+        np.savez_compressed(args.labels, labels=labels, garments=np.array(garments))
     print("garment stats for", len(args.idx), "frames")
 
 

@@ -25,6 +25,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(__file__))
 import story  # noqa: E402
+if os.environ.get("SG_STORY") == "v5":      # re-staged v5 story: same beat ids, tiers and panels
+    sys.path.insert(0, os.path.join(os.path.dirname(__file__), "v5"))
+    import story_v5  # noqa: E402
+    story.BEATS = story_v5.BEATS
 
 from sg_paths import FONT_DIR, ROOT  # noqa: E402
 FPS = 16

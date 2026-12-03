@@ -89,6 +89,9 @@ $SG_PY setup/relocate_paths.py --old "$(cat "$SG_ROOT/OLD_ROOT.txt")"     # rewr
 
 Without the old server, `records/chain.json` still documents the kept take, seed and prompt of every beat.
 
+For the v6 video (PAN 2 for 18–90 s) use the `v6` bundle instead. It is described in [V6_PAN2.md](V6_PAN2.md),
+which also covers the extra PAN 2 environment and weights.
+
 ## 6. Check
 
 ```bash
